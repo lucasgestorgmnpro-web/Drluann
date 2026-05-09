@@ -1,10 +1,10 @@
-import React from "react";
-import ReactDOM from "react-dom/client";
-import Index from "./pages/Index";
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import Index from "./routes/index";
 import "./styles.css";
 
-ReactDOM.createRoot(document.getElementById("root")!).render(
-  <React.StrictMode>
+createRoot(document.getElementById("root")!).render(
+  <StrictMode>
     <Index />
-  </React.StrictMode>
+  </StrictMode>,
 );

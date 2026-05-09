@@ -1,21 +1,29 @@
-# Dr. Luan Navarro — SPA Export Kit
+# Dr. Luan Navarro — SPA (Vite + React Router) para Vercel
 
-Pure React + Vite SPA, ready to deploy on Vercel.
+Versão estática (SPA) do site, pronta para deploy na Vercel.
+Mesma UI, animações Framer Motion e Tailwind preservados.
 
-## Local
-```
+## Rodar localmente
+
+```bash
 npm install
 npm run dev
 ```
 
-## Build
-```
-npm run build
-```
-Output: `dist/`
+## Deploy na Vercel
 
-## Deploy on Vercel
-- Framework preset: **Vite**
-- Build command: `npm run build`
-- Output directory: `dist`
-- `vercel.json` already includes the SPA rewrite so all routes serve `index.html`.
+1. Crie um repositório novo no GitHub e suba este projeto.
+2. Em vercel.com → **Add New… → Project** → importe o repo.
+3. Framework Preset: **Vite** (auto-detectado).
+   - Build Command: `npm run build`
+   - Output Directory: `dist`
+4. Deploy. O `vercel.json` já cuida do roteamento SPA (rewrite para `index.html`).
+
+Pronto. Sem variáveis de ambiente necessárias.
+
+## Estrutura
+
+- `src/pages/Home.tsx` — página única (portada de `routes/index.tsx`).
+- `src/components/` — componentes (Logo, BeforeAfterSlider, FloatingWhatsApp, Reveal, ui/*).
+- `src/assets/` — imagens `.webp`.
+- `src/styles.css` — Tailwind v4 + tokens de design.
